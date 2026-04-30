@@ -21,7 +21,7 @@ function Home() {
                 className="d-inline-flex align-items-center px-4 py-3 bg-secondary text-white rounded-3 shadow-lg"
                 style={{ fontSize: '1.5rem', fontWeight: '600' }}
             >
-                <a href="tel:5551234567" className="text-white text-decoration-none">
+                <a href="tel:4133358743" className="text-white text-decoration-none">
                     (413) 335-8743
                 </a>
             </div>
