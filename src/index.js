@@ -1,8 +1,14 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
+import wrenchIcon from './pictures/wrench.png';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+
+const favicon = document.querySelector("link[rel='icon']");
+if (favicon) {
+  favicon.href = wrenchIcon;
+}
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
