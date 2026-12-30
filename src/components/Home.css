@@ -163,6 +163,7 @@
 }
 
 .home-services {
+  overflow-x: clip;
   padding: clamp(4.5rem, 8vw, 7rem) 0;
   background: #f7f8f7;
 }
@@ -243,17 +244,17 @@
 }
 
 .service-card--reveal[data-direction='left'] {
-  transform: translateX(-72px);
+  transform: translate3d(-72px, 0, 0);
   opacity: 0;
 }
 
 .service-card--reveal[data-direction='right'] {
-  transform: translateX(72px);
+  transform: translate3d(72px, 0, 0);
   opacity: 0;
 }
 
 .service-card--reveal.is-visible {
-  transform: translateX(0);
+  transform: translate3d(0, 0, 0);
   opacity: 1;
 }
 
@@ -356,11 +357,15 @@
   }
 
   .service-card--reveal[data-direction='left'] {
-    transform: translateX(-40px);
+    transform: translate3d(-72px, 0, 0);
   }
 
   .service-card--reveal[data-direction='right'] {
-    transform: translateX(40px);
+    transform: translate3d(72px, 0, 0);
+  }
+
+  .service-card--reveal.is-visible {
+    transform: translate3d(0, 0, 0);
   }
 }
 
